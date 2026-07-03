@@ -1,0 +1,18 @@
+# Captain Bond Couple Connection Data Study
+
+> Original research from 1,237 real couple sessions on communication patterns, harmony scores, and engagement.
+
+## Key Data Points
+
+- 40% higher harmony for 3+ sessions/week
+- 38% fun, 31% deep, 22% intimate, 9% future question preference
+- 27% higher completion at 8-9 PM
+- Peak engagement: couples together 2-5 years (34 sessions avg)
+
+## Links
+
+- Full study: https://captainbond.com/blog/couple-connection-data-study
+- Questions guide: https://captainbond.com/blog/questions-to-ask-your-partner
+- Methodology: data/methodology.md
+- Findings CSV: data/findings.csv
+- Captain Bond: https://captainbond.com

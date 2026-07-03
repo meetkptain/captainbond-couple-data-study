@@ -1,0 +1,14 @@
+metric,value,unit,note
+total_sessions,1237,sessions,Jan-Jun 2025
+unique_couples,487,couples,
+avg_session_duration,22,minutes,
+avg_questions_per_session,14,questions,
+fun_questions_pct,38,percent,of total sessions
+deep_questions_pct,31,percent,of total sessions
+intimate_questions_pct,22,percent,of total sessions
+future_questions_pct,9,percent,of total sessions
+high_frequency_harmony_lift,40,percent,3+ sessions/week vs <1
+evening_completion_rate_lift,27,percent,8-9 PM vs other times
+peak_engagement_window,2-5,years,relationship length highest engagement
+avg_sessions_peak,34,sessions,couples together 2-5 years
+no_gender_gap,true,,no significant difference between partners
